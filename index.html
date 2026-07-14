@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Vaish — Data Analyst | Portfolio</title>
+  <meta name="description" content="Sahil Vaish is a results-driven Data Analyst with 8+ months of experience in data analytics, MIS reporting, and backend data management. Skilled in Excel, SQL, Python and Power BI." />
+  <meta name="keywords" content="Sahil Vaish, Data Analyst, MIS Executive, Power BI, SQL, Python, Excel, Dashboard, Portfolio, Noida" />
+  <meta name="author" content="Sahil Vaish" />
+  <meta property="og:title" content="Sahil Vaish — Data Analyst" />
+  <meta property="og:description" content="Transforming raw data into meaningful business insights through analytics, dashboards and visualization." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#050508" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Libraries -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#050508',
+            muted: '#9a9aad',
+            accent: '#8b5cf6',
+            accent2: '#22d3ee',
+            accent3: '#6366f1'
+          },
+          fontFamily: {
+            display: ['Sora', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="font-body bg-ink text-white antialiased">
+
+  <!-- ══════════ LOADING SCREEN ══════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo font-display">SV<span>.</span></div>
+      <div class="loader-bar"><span id="loader-fill"></span></div>
+      <div class="loader-pct font-display" id="loader-pct">0%</div>
+      <p class="loader-tag">Preparing the experience</p>
+    </div>
+    <div class="loader-curtain"></div>
+  </div>
+
+  <!-- ══════════ SCROLL PROGRESS ══════════ -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-fill"></span></div>
+
+  <!-- ══════════ CUSTOM CURSOR + MOUSE GLOW ══════════ -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+  <div class="mouse-glow" id="mouse-glow" aria-hidden="true"></div>
+
+  <!-- ══════════ ANIMATED BACKGROUND ══════════ -->
+  <div id="tsparticles" aria-hidden="true"></div>
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50">
+    <nav class="nav-shell glass">
+      <a href="#home" class="nav-logo font-display" data-hover>SV<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about" data-hover>About</a></li>
+        <li><a href="#skills" data-hover>Skills</a></li>
+        <li><a href="#projects" data-hover>Projects</a></li>
+        <li><a href="#experience" data-hover>Experience</a></li>
+        <li><a href="#certifications" data-hover>Certifications</a></li>
+        <li><a href="#contact" data-hover>Contact</a></li>
+      </ul>
+      <div class="flex items-center gap-3">
+        <a href="assets/Sahil_Vaish_Resume.pdf" download class="btn btn-sm btn-primary nav-cta" data-hover>
+          <i class="fa-solid fa-download"></i><span>Resume</span>
+        </a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" data-hover>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="mobile-menu glass-strong">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#certifications" class="mobile-link">Certifications</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <div class="mobile-socials">
+      <a href="https://linkedin.com/in/sahilvxish" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/sahilxvaish/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://leetcode.com/u/sahilvxish" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ══════════ HERO ══════════ -->
+    <section id="home" class="hero relative min-h-screen flex items-center justify-center overflow-hidden">
+      <div class="hero-content relative z-10 text-center px-6">
+        <div class="hero-badge glass" data-hero>
+          <span class="pulse-dot"></span> Open to Data Analyst Opportunities
+        </div>
+
+        <h1 class="hero-name font-display" data-hero>
+          <span class="hero-name-line">SAHIL</span>
+          <span class="hero-name-line gradient-text">VAISH</span>
+        </h1>
+
+        <div class="hero-role font-display" data-hero>
+          <span class="hero-role-static">I'm a</span>
+          <span id="typed-role" class="gradient-text"></span>
+        </div>
+
+        <p class="hero-tagline" data-hero>
+          Transforming raw data into meaningful business insights through
+          analytics, dashboards and visualization.
+        </p>
+
+        <div class="hero-cta" data-hero>
+          <a href="#projects" class="btn btn-primary magnetic" data-hover>
+            <span>View Projects</span><i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="assets/Sahil_Vaish_Resume.pdf" download class="btn btn-glass magnetic" data-hover>
+            <i class="fa-solid fa-download"></i><span>Download Resume</span>
+          </a>
+          <a href="#contact" class="btn btn-ghost magnetic" data-hover>
+            <span>Contact</span><i class="fa-solid fa-paper-plane"></i>
+          </a>
+        </div>
+
+        <div class="hero-stats" data-hero>
+          <div class="hero-stat glass">
+            <span class="hero-stat-num font-display gradient-text">8+</span>
+            <span class="hero-stat-label">Months Experience</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat glass">
+            <span class="hero-stat-num font-display gradient-text">99%+</span>
+            <span class="hero-stat-label">Data Accuracy</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat glass">
+            <span class="hero-stat-num font-display gradient-text">3</span>
+            <span class="hero-stat-label">BI Dashboard Projects</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating skill chips -->
+      <div class="float-chip chip-1 glass" aria-hidden="true"><i class="fa-solid fa-chart-column"></i> Power BI</div>
+      <div class="float-chip chip-2 glass" aria-hidden="true"><i class="fa-solid fa-database"></i> SQL</div>
+      <div class="float-chip chip-3 glass" aria-hidden="true"><i class="fa-brands fa-python"></i> Python</div>
+      <div class="float-chip chip-4 glass" aria-hidden="true"><i class="fa-solid fa-file-excel"></i> Excel</div>
+
+      <a href="#about" class="scroll-indicator" data-hover aria-label="Scroll down">
+        <span class="scroll-indicator-text">Scroll</span>
+        <span class="scroll-indicator-track"><span class="scroll-indicator-thumb"></span></span>
+      </a>
+    </section>
+
+    <!-- ══════════ ABOUT ══════════ -->
+    <section id="about" class="section relative">
+      <div class="section-inner">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-user"></i> About Me</span>
+          <h2 class="section-title font-display reveal-text">Turning data into <span class="gradient-text">decisions</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main glass-card" data-aos="fade-up" data-aos-delay="100">
+            <p class="about-lead">
+              Results-driven <strong>Data Analyst</strong> with <strong>8+ months</strong> of hands-on
+              experience in data analytics, MIS reporting, and backend data management.
+            </p>
+            <p class="about-text">
+              Skilled in Microsoft Excel, SQL, Python, and Power BI, with a proven ability to clean,
+              validate, and transform raw datasets into interactive dashboards and actionable business
+              insights. Adept at applying ETL processes, data visualization, and KPI reporting to reduce
+              discrepancies, streamline operations, and support data-driven decision-making.
+            </p>
+            <p class="about-text">
+              Currently seeking to leverage strong analytical thinking and problem-solving skills to
+              drive measurable business impact in a Data Analyst role.
+            </p>
+            <div class="about-chips">
+              <span class="chip glass"><i class="fa-solid fa-briefcase"></i> MIS Reporting</span>
+              <span class="chip glass"><i class="fa-solid fa-chart-pie"></i> Data Analytics</span>
+              <span class="chip glass"><i class="fa-solid fa-server"></i> Backend Data Management</span>
+              <span class="chip glass"><i class="fa-solid fa-file-excel"></i> Excel</span>
+              <span class="chip glass"><i class="fa-solid fa-database"></i> SQL</span>
+              <span class="chip glass"><i class="fa-brands fa-python"></i> Python</span>
+              <span class="chip glass"><i class="fa-solid fa-chart-column"></i> Power BI</span>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <div class="glass-card about-edu tilt" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-max="6">
+              <div class="about-edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div>
+                <h3 class="font-display">B.Tech — Computer Science Engineering</h3>
+                <p>Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun</p>
+                <span class="about-edu-date">08/2021 — 08/2025</span>
+              </div>
+            </div>
+            <div class="glass-card about-loc tilt" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="6">
+              <div class="about-edu-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h3 class="font-display">Noida, Uttar Pradesh</h3>
+                <p>India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated counters -->
+        <div class="counters" data-aos="fade-up" data-aos-delay="150">
+          <div class="counter-card glass-card tilt" data-tilt data-tilt-max="8">
+            <div class="counter-num font-display"><span class="counter" data-target="8" data-suffix="+">0</span></div>
+            <div class="counter-label">Months of<br>Experience</div>
+          </div>
+          <div class="counter-card glass-card tilt" data-tilt data-tilt-max="8">
+            <div class="counter-num font-display"><span class="counter" data-target="99" data-suffix="%+">0</span></div>
+            <div class="counter-label">Data Accuracy<br>Maintained</div>
+          </div>
+          <div class="counter-card glass-card tilt" data-tilt data-tilt-max="8">
+            <div class="counter-num font-display"><span class="counter" data-target="5000" data-suffix="+">0</span></div>
+            <div class="counter-label">Property Listings<br>Managed</div>
+          </div>
+          <div class="counter-card glass-card tilt" data-tilt data-tilt-max="8">
+            <div class="counter-num font-display"><span class="counter" data-target="15" data-suffix="%">0</span></div>
+            <div class="counter-label">Reduction in Data<br>Discrepancies</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ SKILLS ══════════ -->
+    <section id="skills" class="section relative">
+      <div class="section-inner">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-layer-group"></i> Technical Arsenal</span>
+          <h2 class="section-title font-display reveal-text">Skills &amp; <span class="gradient-text">Expertise</span></h2>
+          <p class="section-sub">The tools I use to clean, model and visualize data that drives business decisions.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glass-card tilt" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-max="5">
+            <div class="skill-card-head">
+              <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+              <h3 class="font-display">Programming &amp; Databases</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill"><i class="fa-brands fa-python"></i> Python</span>
+              <span class="skill-pill"><i class="fa-solid fa-database"></i> SQL</span>
+              <span class="skill-pill"><i class="fa-brands fa-java"></i> Java</span>
+              <span class="skill-pill"><i class="fa-solid fa-elephant"></i> PostgreSQL</span>
+              <span class="skill-pill"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+              <span class="skill-pill"><i class="fa-solid fa-square-root-variable"></i> DAX</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card tilt" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-max="5">
+            <div class="skill-card-head">
+              <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <h3 class="font-display">Analytics &amp; Visualization</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill"><i class="fa-solid fa-chart-column"></i> Power BI</span>
+              <span class="skill-pill"><i class="fa-solid fa-file-excel"></i> Excel</span>
+              <span class="skill-pill"><i class="fa-solid fa-bolt"></i> Power Query</span>
+              <span class="skill-pill"><i class="fa-solid fa-table"></i> Pandas</span>
+              <span class="skill-pill"><i class="fa-solid fa-calculator"></i> NumPy</span>
+              <span class="skill-pill"><i class="fa-solid fa-chart-area"></i> Matplotlib</span>
+              <span class="skill-pill"><i class="fa-solid fa-display"></i> Dashboard Development</span>
+              <span class="skill-pill"><i class="fa-solid fa-magnifying-glass-chart"></i> EDA</span>
+              <span class="skill-pill"><i class="fa-solid fa-gauge-high"></i> KPI Reporting</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card tilt" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="5">
+            <div class="skill-card-head">
+              <div class="skill-icon"><i class="fa-solid fa-gears"></i></div>
+              <h3 class="font-display">Data Engineering &amp; Workflow</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill"><i class="fa-solid fa-broom"></i> Data Cleaning</span>
+              <span class="skill-pill"><i class="fa-solid fa-arrows-rotate"></i> ETL</span>
+              <span class="skill-pill"><i class="fa-solid fa-clipboard-list"></i> MIS Reporting</span>
+              <span class="skill-pill"><i class="fa-brands fa-github"></i> GitHub</span>
+              <span class="skill-pill"><i class="fa-solid fa-brain"></i> Analytical Thinking</span>
+              <span class="skill-pill"><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ PROJECTS ══════════ -->
+    <section id="projects" class="section relative">
+      <div class="section-inner">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-diagram-project"></i> Featured Work</span>
+          <h2 class="section-title font-display reveal-text">Data Analytics <span class="gradient-text">Projects</span></h2>
+          <p class="section-sub">End-to-end analytics solutions — from raw datasets to interactive, decision-ready dashboards.</p>
+        </div>
+        <!-- Projects are rendered from the projectsData array in script.js -->
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ══════════ EXPERIENCE ══════════ -->
+    <section id="experience" class="section relative">
+      <div class="section-inner">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-briefcase"></i> Career Journey</span>
+          <h2 class="section-title font-display reveal-text">Professional <span class="gradient-text">Experience</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-line" aria-hidden="true"><span id="timeline-fill"></span></div>
+
+          <article class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card glass-card tilt" data-tilt data-tilt-max="4">
+              <div class="timeline-top">
+                <span class="timeline-date current"><span class="pulse-dot"></span> 02/2026 — Present</span>
+                <a href="https://drive.google.com/file/d/1J5ww2RV6r_D0sP_Z1-VaBZMmB3_CB3I9/view?usp=sharing" target="_blank" rel="noopener" class="timeline-doc" data-hover title="View document"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+              <h3 class="timeline-role font-display">MIS Executive</h3>
+              <p class="timeline-company">Gamingzen Entertainment Pvt Ltd · Noida, India</p>
+              <ul class="timeline-points">
+                <li>Spearhead daily call and business data operations across multiple datasets, leveraging Microsoft Excel to maintain <strong>99%+ data accuracy</strong> for organizational reporting.</li>
+                <li>Deliver regular and ad-hoc <strong>MIS reports and dashboards</strong>, providing responsive data support that enables faster, data-driven decisions for marketing and management teams.</li>
+                <li>Analyse operational data to identify emerging trends and root causes, <strong>reducing data discrepancies by 15%</strong> and improving overall reporting reliability.</li>
+              </ul>
+              <div class="timeline-metrics">
+                <span class="metric-chip"><i class="fa-solid fa-bullseye"></i> 99%+ Data Accuracy</span>
+                <span class="metric-chip"><i class="fa-solid fa-file-lines"></i> MIS Reporting</span>
+                <span class="metric-chip"><i class="fa-solid fa-arrow-trend-down"></i> 15% Fewer Discrepancies</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card glass-card tilt" data-tilt data-tilt-max="4">
+              <div class="timeline-top">
+                <span class="timeline-date">11/2025 — 02/2026</span>
+                <a href="https://drive.google.com/drive/folders/1afgRTeLZfgnqdEUcqL-NgEPWbKSg4kAO?usp=drive_link" target="_blank" rel="noopener" class="timeline-doc" data-hover title="View document"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+              <h3 class="timeline-role font-display">Data Operator</h3>
+              <p class="timeline-company">Codeguardian Tech International Pvt Ltd · Noida, India</p>
+              <ul class="timeline-points">
+                <li>Managed and updated a backend database of <strong>5,000+ property listings</strong>, ensuring data integrity to support daily business operations.</li>
+                <li>Performed accurate data entry, verification, and reconciliation across internal systems, minimizing errors and improving record management efficiency.</li>
+              </ul>
+              <div class="timeline-metrics">
+                <span class="metric-chip"><i class="fa-solid fa-database"></i> 5000+ Property Listings</span>
+                <span class="metric-chip"><i class="fa-solid fa-shield-halved"></i> Data Integrity</span>
+                <span class="metric-chip"><i class="fa-solid fa-check-double"></i> Data Verification</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card glass-card tilt" data-tilt data-tilt-max="4">
+              <div class="timeline-top">
+                <span class="timeline-date">08/2024 — 10/2024</span>
+                <a href="https://drive.google.com/file/d/1NZ0kb1HPhkQLPY5Q-33ExhP73dms6GMR/view?usp=sharing" target="_blank" rel="noopener" class="timeline-doc" data-hover title="View document"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+              <h3 class="timeline-role font-display">MERN Stack Web Development Intern</h3>
+              <p class="timeline-company">GeeksForGeeks · Noida, India</p>
+              <ul class="timeline-points">
+                <li>Developed responsive web pages using JavaScript and React.js, <strong>improving page load times by 20%</strong> and enhancing overall user experience.</li>
+              </ul>
+              <div class="timeline-metrics">
+                <span class="metric-chip"><i class="fa-solid fa-gauge-high"></i> 20% Faster Page Load</span>
+                <span class="metric-chip"><i class="fa-solid fa-mobile-screen"></i> Responsive Development</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ CERTIFICATIONS ══════════ -->
+    <section id="certifications" class="section relative">
+      <div class="section-inner">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-certificate"></i> Credentials</span>
+          <h2 class="section-title font-display reveal-text">Certifications &amp; <span class="gradient-text">Learning</span></h2>
+          <p class="section-sub">Continuous learning from industry-leading programs.</p>
+        </div>
+
+        <div class="cert-carousel" data-aos="fade-up" data-aos-delay="150">
+          <div class="swiper cert-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <a href="https://drive.google.com/file/d/1PbGnnMw8oXvZdMeFMs5egy3G4AckLm8P/view?usp=sharing" target="_blank" rel="noopener" class="cert-card glass-card tilt" data-tilt data-tilt-max="8" data-hover>
+                  <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+                  <span class="cert-issuer">Cisco Networking Academy</span>
+                  <h3 class="cert-title font-display">Data Analytics Essentials</h3>
+                  <span class="cert-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="https://drive.google.com/drive/folders/1BrgD_fe8_vksPzK8sz6xOQyFwSB_KF2k?usp=drive_link" target="_blank" rel="noopener" class="cert-card glass-card tilt" data-tilt data-tilt-max="8" data-hover>
+                  <div class="cert-icon"><i class="fa-solid fa-flask"></i></div>
+                  <span class="cert-issuer">Internshala Trainings</span>
+                  <h3 class="cert-title font-display">Data Science Course</h3>
+                  <span class="cert-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="https://drive.google.com/file/d/116Dz7FPk82jQo_AXfFW6M1jVa9RpTSNZ/view?pli=1" target="_blank" rel="noopener" class="cert-card glass-card tilt" data-tilt data-tilt-max="8" data-hover>
+                  <div class="cert-icon"><i class="fa-solid fa-building-columns"></i></div>
+                  <span class="cert-issuer">Accenture</span>
+                  <h3 class="cert-title font-display">Data Analytics &amp; Visualization Virtual Experience</h3>
+                  <span class="cert-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="https://drive.google.com/file/d/119VhK933TfvzaSOseezcJfz-GESBtyPN/view" target="_blank" rel="noopener" class="cert-card glass-card tilt" data-tilt data-tilt-max="8" data-hover>
+                  <div class="cert-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                  <span class="cert-issuer">Tata Group</span>
+                  <h3 class="cert-title font-display">Data Visualisation: Empowering Business with Effective Insights</h3>
+                  <span class="cert-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="https://drive.google.com/file/d/10UngwuajdFtXzqfgztt0I_qr0Tm3-ObE/view" target="_blank" rel="noopener" class="cert-card glass-card tilt" data-tilt data-tilt-max="8" data-hover>
+                  <div class="cert-icon"><i class="fa-brands fa-aws"></i></div>
+                  <span class="cert-issuer">Coursera</span>
+                  <h3 class="cert-title font-display">Introduction to AWS Cloud Careers</h3>
+                  <span class="cert-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="https://drive.google.com/file/d/16W6eRlbMIW2XKR19kchPrewTkkge4xnO/view" target="_blank" rel="noopener" class="cert-card glass-card tilt" data-tilt data-tilt-max="8" data-hover>
+                  <div class="cert-icon"><i class="fa-solid fa-rocket"></i></div>
+                  <span class="cert-issuer">TCS iON</span>
+                  <h3 class="cert-title font-display">Career Edge: Young Professional</h3>
+                  <span class="cert-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="cert-nav">
+            <button class="cert-btn cert-prev" data-hover aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+            <div class="cert-pagination"></div>
+            <button class="cert-btn cert-next" data-hover aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ CONTACT ══════════ -->
+    <section id="contact" class="section relative">
+      <div class="section-inner">
+        <div class="contact-shell glass-card" data-aos="fade-up">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <span class="eyebrow"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+          <h2 class="contact-title font-display reveal-text">Let's build something <span class="gradient-text">data-driven</span></h2>
+          <p class="contact-sub">
+            I'm currently seeking Data Analyst opportunities. Whether you have a role,
+            a project, or just want to talk data — my inbox is always open.
+          </p>
+          <a href="mailto:sahilxvaish@gmail.com" class="btn btn-primary btn-lg magnetic" data-hover>
+            <i class="fa-solid fa-envelope"></i><span>sahilxvaish@gmail.com</span>
+          </a>
+
+          <div class="contact-grid">
+            <a href="mailto:sahilxvaish@gmail.com" class="contact-card glass" data-hover>
+              <i class="fa-solid fa-envelope"></i>
+              <span class="contact-card-label">Email</span>
+              <span class="contact-card-value">sahilxvaish@gmail.com</span>
+            </a>
+            <a href="tel:+918957725139" class="contact-card glass" data-hover>
+              <i class="fa-solid fa-phone"></i>
+              <span class="contact-card-label">Phone</span>
+              <span class="contact-card-value">+91 89577 25139</span>
+            </a>
+            <a href="https://linkedin.com/in/sahilvxish" target="_blank" rel="noopener" class="contact-card glass" data-hover>
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span class="contact-card-label">LinkedIn</span>
+              <span class="contact-card-value">in/sahilvxish</span>
+            </a>
+            <a href="https://github.com/sahilxvaish/" target="_blank" rel="noopener" class="contact-card glass" data-hover>
+              <i class="fa-brands fa-github"></i>
+              <span class="contact-card-label">GitHub</span>
+              <span class="contact-card-value">sahilxvaish</span>
+            </a>
+            <a href="https://leetcode.com/u/sahilvxish" target="_blank" rel="noopener" class="contact-card glass" data-hover>
+              <i class="fa-solid fa-code"></i>
+              <span class="contact-card-label">LeetCode</span>
+              <span class="contact-card-value">u/sahilvxish</span>
+            </a>
+            <div class="contact-card glass">
+              <i class="fa-solid fa-location-dot"></i>
+              <span class="contact-card-label">Location</span>
+              <span class="contact-card-value">Noida, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="#home" class="nav-logo font-display" data-hover>SV<span>.</span></a>
+      <p>© 2026 Sahil Vaish — Data Analyst. Crafted with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/sahilvxish" target="_blank" rel="noopener" aria-label="LinkedIn" data-hover><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/sahilxvaish/" target="_blank" rel="noopener" aria-label="GitHub" data-hover><i class="fa-brands fa-github"></i></a>
+        <a href="https://leetcode.com/u/sahilvxish" target="_blank" rel="noopener" aria-label="LeetCode" data-hover><i class="fa-solid fa-code"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════ BACK TO TOP ══════════ -->
+  <button id="back-to-top" class="back-to-top glass" aria-label="Back to top" data-hover>
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ══════════ SCRIPTS ══════════ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
